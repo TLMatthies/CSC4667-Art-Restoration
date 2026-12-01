@@ -1,3 +1,5 @@
 .venv/
 MuralDH.zip
 MuralDH/
+comparison_runs/
+__pycache__/
