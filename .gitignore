@@ -1,2 +1,5 @@
 .venv/
-./MuralDH.zip
+MuralDH.zip
+MuralDH/
+comparison_runs/
+__pycache__/
